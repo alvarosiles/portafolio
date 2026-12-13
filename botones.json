@@ -315,7 +315,7 @@
       "textoEn": "Banks",
       "descripcion": "Transferencia o QR desde tu banco",
       "descripcionEn": "Transfer or QR from your bank",
-      "href": "images/qr-ejemplo.png",
+      "href": "images/qr-union.png",
       "accion": "bancos",
       "clase": "button button-bancos",
       "icono": "icons/banco.svg",
@@ -327,29 +327,37 @@
           "nombre": "banco-union",
           "texto": "Banco Unión",
           "icono": "icons/banco-union.png",
-          "qr": "images/qr-ejemplo.png",
-          "qrEjemplo": true
+          "qr": "images/qr-union.png"
         },
         {
           "nombre": "banco-bnb",
           "texto": "Banco BNB",
           "icono": "icons/banco-bnb.png",
-          "qr": "images/qr-ejemplo.png",
-          "qrEjemplo": true
+          "qr": "images/qr-bnb.png"
         },
         {
           "nombre": "banco-mercantil",
           "texto": "Banco Mercantil",
           "icono": "icons/banco-mercantil.png",
-          "qr": "images/qr-ejemplo.png",
-          "qrEjemplo": true
+          "qr": "images/qr-mercantil.png"
         },
         {
           "nombre": "banco-sol",
           "texto": "Banco Sol",
           "icono": "icons/banco-sol.svg",
-          "qr": "images/qr-ejemplo.png",
-          "qrEjemplo": true
+          "qr": "images/qr-sol.png"
+        },
+        {
+          "nombre": "altoke",
+          "texto": "Altoke",
+          "icono": "icons/altoke.png",
+          "qr": "images/qr-altoke.png"
+        },
+        {
+          "nombre": "bille",
+          "texto": "Bille",
+          "icono": "icons/bille.png",
+          "qr": "images/qr-bille.png"
         }
       ]
     }

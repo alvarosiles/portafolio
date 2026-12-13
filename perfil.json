@@ -11,6 +11,7 @@
     "idioma": "auto",
     "mostrarIdioma": true,
     "tema": "auto",
-    "mostrarTema": true
+    "mostrarTema": true,
+    "mostrarQr": true
   }
 }
